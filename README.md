@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  🔭 正在做 Ariadne：让想法走向行动的 AI 工作区<br>
+  🔭 正在做 Mochi-Airwaves：个人播客电台<br>
   🛠️ 喜欢嵌入式、后端、软件开发和 AI Agent<br>
   💬 欢迎围绕项目与技术交流<br>
 </p>
