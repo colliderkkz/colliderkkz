@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=00D4AA&center=true&vCenter=true&width=640&lines=Building+Ariadne;Embedded+%C3%97+Backend+%C3%97+AI+Agents;Making+ideas+real" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=00D4AA&center=true&vCenter=true&width=640&lines=Tuning+in+to+Mochi+Airwaves;Feeding+my+MochiPod+pet;Watering+plants+at+Flower+Shop;Embedded+%C3%97+Backend+%C3%97+AI+Agents" alt="Mochi Airwaves · MochiPod · Flower Shop · Embedded × Backend × AI Agents"/>
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  🔭 正在做 Mochi-Airwaves：个人播客电台<br>
+  🔭 最近在折腾 Mochi Airwaves，给电台加了个磁带柜 📼<br>
   🛠️ 喜欢嵌入式、后端、软件开发和 AI Agent<br>
   💬 欢迎围绕项目与技术交流<br>
 </p>
@@ -34,9 +34,27 @@
 
 ## 💻 Featured Projects
 
-### 🧵 [Ariadne](https://github.com/colliderkkz/Ariadne) · AI 应用 / 持续开发
+### 📻 [Mochi Airwaves](https://github.com/colliderkkz/Mochi-Airwaves) · 洋果子电波回收站 / 互联网电台
 
-我的主打项目：从零散想法出发，在 AI 对话中梳理思路，再把想法推进为项目。前端、后端与数据持久化由我持续开发和迭代。
+把个人电台搬进了像素桌面。可以听播客、翻听众来信，也可以对着留声机录一段话寄给台主。
+
+[打开电台](https://airwaves.ocha.im/) · [RSS 订阅](https://airwaves.ocha.im/api/feed.xml)
+
+### 🥚 [MochiPod](https://github.com/colliderkkz/mochipod) · iPod Classic / Android
+
+给 iPod 写了个拓麻歌子。转动 Click Wheel 选吃的，按下中键开饭！Android 版支持触屏和经典三键。
+
+[Rockbox 候选版](https://github.com/colliderkkz/mochipod/tree/main/downloads/1.0.0-rc.3)（模拟器测试） · [Android 1.2.0](https://github.com/colliderkkz/mochipod/releases/tag/apk-v1.2.0)
+
+### 🌷 [Flower Shop](https://github.com/colliderkkz/flower-shop) · 多人在线像素花铺
+
+和 iebb 一起开的[小花铺](https://bloom-cottage.pages.dev/)。可以画自己的小人，和其他人一起爬梯子、种花、浇水。店里还养了水母～
+
+**Tech Stack**: `JavaScript` `Canvas` `WebSocket` `Cloudflare Workers`
+
+### 🧵 [Ariadne](https://github.com/colliderkkz/Ariadne) · AI 应用 / 个人工作区
+
+把零散的想法记下来，和 AI 聊一聊，再把想做的事情变成项目，慢慢记录进展。
 
 **Tech Stack**: `Next.js` `FastAPI` `PostgreSQL` `LLM API`
 
@@ -61,13 +79,9 @@
 
 **Tech Stack**: `Python` `Windows` `LLM API`
 
+### 📔 [memo](https://github.com/colliderkkz/memo) · Web 应用
 
-### 📔 [memo](https://github.com/colliderkkz/Cadence) · Web 应用
-
-个人日记平台 —— 记录生活的节奏。
-由Pleasurecruise/my-memos改编
-
-
+用来写日记、贴照片的本地备忘录，改编自 [Pleasurecruise/my-memos](https://github.com/Pleasurecruise/my-memos)。
 
 ## 📊 My Stats
 
