@@ -34,6 +34,21 @@
 
 ## 💻 Featured Projects
 
+### 🐟 [An Intelligent Aquarium System](https://github.com/colliderkkz/An-Intelligent-Aquarium-System-Based-on-LSTM-Prediction-and-ESP32-Edge-Computing) · 嵌入式 / 边缘 AI
+
+基于 **ESP32-S3** 的嵌入式系统 + **LSTM 水质预测模型**的构建与边缘部署。
+针对多传感器融合、边缘 AI 部署等关键问题给出的完整解决方案 ——
+一个真正会"思考"的鱼缸。
+
+**Tech Stack**: `ESP32-S3` `LSTM` `Python` `Edge AI` `Multi-Sensor Fusion`
+
+### 🎯 [Yolov5-Deepsort Underwater Tracking](https://github.com/colliderkkz/Yolov5-Deepsort-main) · 计算机视觉
+
+基于 **YOLOv5s + DeepSORT** 实现水下生物游速的自动化识别与计算，
+针对水下图像模糊、光线暗、目标遮挡等问题做了优化。
+
+**Tech Stack**: `YOLOv5` `DeepSORT` `Computer Vision`
+
 ### 📻 [Mochi Airwaves](https://github.com/colliderkkz/Mochi-Airwaves) · 洋果子电波回收站 / 互联网电台
 
 把个人电台搬进了像素桌面。可以听播客、翻听众来信，也可以对着留声机录一段话寄给台主。
@@ -58,30 +73,13 @@
 
 **Tech Stack**: `Next.js` `FastAPI` `PostgreSQL` `LLM API`
 
-### 🐟 [An Intelligent Aquarium System](https://github.com/colliderkkz/An-Intelligent-Aquarium-System-Based-on-LSTM-Prediction-and-ESP32-Edge-Computing) · 嵌入式 / 边缘 AI
-
-基于 **ESP32-S3** 的嵌入式系统 + **LSTM 水质预测模型**的构建与边缘部署。
-针对多传感器融合、边缘 AI 部署等关键问题给出的完整解决方案 ——
-一个真正会"思考"的鱼缸。
-
-**Tech Stack**: `ESP32-S3` `LSTM` `Python` `Edge AI` `Multi-Sensor Fusion`
-
-### 🎯 [Yolov5-Deepsort Underwater Tracking](https://github.com/colliderkkz/Yolov5-Deepsort-main) · 计算机视觉
-
-基于 **YOLOv5s + DeepSORT** 实现水下生物游速的自动化识别与计算，
-针对水下图像模糊、光线暗、目标遮挡等问题做了优化。
-
-**Tech Stack**: `YOLOv5` `DeepSORT` `Computer Vision`
-
 ### 😤 [HECKLE](https://github.com/colliderkkz/HECKLE) · 桌面软件 / LLM
 
 一个会根据当前应用和窗口切换生成吐槽的 Windows 桌面小应用。
 
 **Tech Stack**: `Python` `Windows` `LLM API`
 
-### 📔 [memo](https://github.com/colliderkkz/memo) · Web 应用
 
-用来写日记、贴照片的本地备忘录，改编自 [Pleasurecruise/my-memos](https://github.com/Pleasurecruise/my-memos)。
 
 ## 📊 My Stats
 
